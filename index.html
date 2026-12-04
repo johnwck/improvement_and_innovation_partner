@@ -1841,15 +1841,15 @@
       </div>
 
       <div class="case-studies-grid">
-        <!-- Card 1: Healthcare ER -->
-        <article class="case-card fade-in-up delay-1" data-case="healthcare" id="caseCardHealthcare" tabindex="0" role="button" aria-haspopup="dialog">
+        <!-- Card 1: KKH Children's Emergency -->
+        <article class="case-card fade-in-up delay-1" data-case="story1" id="caseCardStory1" tabindex="0" role="button" aria-haspopup="dialog">
           <div class="card-top">
             <div class="case-badge-row">
               <span class="case-badge">28 minutes reduction</span>
             </div>
-            <h3 class="case-headline">Reduced Children's Emergency Wait Times by 28 Minutes</h3>
+            <h3 class="case-headline">Reducing Children’s Emergency Wait Time by 28 Minutes (KKH)</h3>
             <p class="case-preview-result">
-              Cut waiting times from a grueling 3-hour baseline, lowered doctor sick leave rates, and secured the prestigious SingHealth Family Target Zero Harm Award.
+              Cut average consultation wait times from a 3-hour baseline, lowered doctor medical leave rates, and won the SingHealth Family Target Zero Harm Award.
             </p>
           </div>
           <div class="card-bottom">
@@ -1863,37 +1863,37 @@
           </div>
         </article>
 
-        <!-- Card 2: Financial Shared Services -->
-        <article class="case-card fade-in-up delay-2" data-case="financial" id="caseCardFinancial" tabindex="0" role="button" aria-haspopup="dialog">
-          <div class="card-top">
-            <div class="case-badge-row">
-              <span class="case-badge">50% manpower reduction</span>
-            </div>
-            <h3 class="case-headline">Reduced Financial Shared Services Manpower by 50%</h3>
-            <p class="case-preview-result">
-              Automated APAC &amp; Japan daily financial reconciliation for Agilent Technologies, reducing required headcount from 4 full-time staff down to 2.
-            </p>
-          </div>
-          <div class="card-bottom">
-            <span class="view-modal-btn">
-              Read Case Study
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </span>
-          </div>
-        </article>
-
-        <!-- Card 3: Health-Tech Operations -->
-        <article class="case-card fade-in-up delay-3" data-case="healthtech" id="caseCardHealthtech" tabindex="0" role="button" aria-haspopup="dialog">
+        <!-- Card 2: Speedoc Mobile Nursing Capacity Utilisation -->
+        <article class="case-card fade-in-up delay-2" data-case="story2" id="caseCardStory2" tabindex="0" role="button" aria-haspopup="dialog">
           <div class="card-top">
             <div class="case-badge-row">
               <span class="case-badge">20% utilisation increase</span>
             </div>
-            <h3 class="case-headline">Increased Nurse Capacity Utilisation by 20%</h3>
+            <h3 class="case-headline">Increasing Mobile Nursing Capacity Utilisation from 60% to 80% (Speedoc)</h3>
             <p class="case-preview-result">
-              Built centralized data warehouse and CEO operational dashboards for Speedoc to re-engineer workforce planning and fleet dispatch.
+              Standardised field capacity definitions and built automated Star Schema data pipelines and dashboards—lifting nurse utilisation from 60% to over 80% without burnout.
+            </p>
+          </div>
+          <div class="card-bottom">
+            <span class="view-modal-btn">
+              Read Case Study
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </span>
+          </div>
+        </article>
+
+        <!-- Card 3: Speedoc Teleconsultation Fulfilment Rate -->
+        <article class="case-card fade-in-up delay-3" data-case="story3" id="caseCardStory3" tabindex="0" role="button" aria-haspopup="dialog">
+          <div class="card-top">
+            <div class="case-badge-row">
+              <span class="case-badge">20% fulfilment increase</span>
+            </div>
+            <h3 class="case-headline">Increasing Teleconsultation Fulfilment Rate from 70% to 90% (Speedoc)</h3>
+            <p class="case-preview-result">
+              Aligned cancellation root-cause metrics, deployed automated demand-pattern dashboards, and coached operations teams to lift phone consultation fulfilment from 70% to 90%.
             </p>
           </div>
           <div class="card-bottom">
@@ -2215,119 +2215,112 @@
          3. Case Studies Data & Modal Functionality
          ------------------------------------------------------------------------ */
       const caseStudiesData = {
-        healthcare: {
+        story1: {
           badge: '28 minutes reduction',
-          title: 'Reduced Children\'s Emergency Wait Times by 28 Minutes',
+          title: 'Reducing Children’s Emergency Wait Time by 28 Minutes (KKH)',
           content: `
             <div>
               <div class="modal-section-title">The Operational Challenge</div>
               <p class="modal-section-text">
-                Patient wait times in the Children’s Emergency department averaged 3 hours, frequently spiking up to 6 hours. These extreme delays created high caregiver distress, resulting in frequent workplace friction that exacerbated doctor stress and escalated medical leave rates. This created a vicious cycle of critical manpower shortages and compounding wait times.
-              </p>
-              <p class="modal-section-text" style="margin-top: 10px;">
-                Operationally, the department relied on assumptions – believing bottlenecks always occur at 6:00 pm – rather than using empirical data analytics to map the real-time patient intake and discharge.
+                Patient wait times in the Children’s Emergency averaged 3 hours. Long delays drove up caregiver anxiety and frustration, spilling over into verbal abuse toward doctors. Rising workplace stress led to higher clinician medical leave rates, creating a vicious cycle of manpower shortages and worsening wait times. Operationally, the department relied on the long-held assumption that bottlenecks always occurred at 6:00 pm—resulting in misaligned shift coverage.
               </p>
             </div>
             <div>
               <div class="modal-section-title">The Diagnostic Approach</div>
               <p class="modal-section-text" style="margin-bottom: 8px;">
-                To break the cycle, a comprehensive data-driven operational diagnosis was executed:
+                Rather than adding headcount or software on top of a misunderstood workflow, I partnered with doctors and nurses on the ground to run a data-driven operational diagnosis:
               </p>
               <ul class="modal-list">
-                <li><strong>Activity and Motion Waste Mapping:</strong> Tracked clinical activity and movement data to uncover hidden systemic inefficiencies and time loss among junior doctors.</li>
-                <li><strong>Cumulative Backlog Modelling:</strong> Transformed raw operational data into a cumulative backlog model to uncover the exact bottleneck hours based on actual historical patient inflow and outflow.</li>
+                <li><strong>Activity and Motion Waste Mapping:</strong> Tracked frontline clinical workflows and movement data among junior doctors to expose hidden delays and non-value-added time loss.</li>
+                <li><strong>Cumulative Backlog Modelling:</strong> Analysed historical patient inflow against consultation outflow to pinpoint the exact hours when patient backlogs actually built up—replacing assumptions with ground truth.</li>
               </ul>
             </div>
             <div>
-              <div class="modal-section-title">The Re-Engineered Solutions</div>
+              <div class="modal-section-title">The Scalable and Sustainable Solution</div>
               <ul class="modal-list">
-                <li><strong>Clinical Role and Mentorship Redesign:</strong> Shifted senior doctors from high-volume patient consultations to active floor supervision and real-time guidance. This eliminated the major bottleneck of junior doctors idling or walking around to locate senior doctors for consultation.</li>
-                <li><strong>Dynamic Capacity and Shift Optimisation:</strong> Introduced targeted coverage shifts that synchronized with data-verified bottleneck hours, preventing backlog accumulation before it started.</li>
-              </ul>
-            </div>
-            <div class="modal-highlight-box">
-              <div class="modal-highlight-title">Measurable Verified Impact:</div>
-              <ul class="modal-list" style="margin-top: 6px;">
-                <li>28-minute reduction in average emergency department wait times.</li>
-                <li>Significant decrease in clinician medical leave rates, directly validating the reduced workplace stress and doctor burnout.</li>
-                <li>Honoured with the prestigious SingHealth Family Target Zero Harm Award.</li>
-              </ul>
-            </div>
-          `
-        },
-        financial: {
-          badge: '50% manpower reduction',
-          title: 'Reduced Financial Shared Services Manpower by 50%',
-          content: `
-            <div>
-              <div class="modal-section-title">The Operational Challenge</div>
-              <p class="modal-section-text">
-                Following a corporate divestiture, Agilent Technologies transitioned regional financial accounting services from HP. The incumbent process required 4 dedicated headcounts based in Singapore to manually perform daily and monthly multi-currency account reconciliations for all entities across the Asia Pacific and Japan (APJ) region.
-              </p>
-              <p class="modal-section-text" style="margin-top: 10px;">
-                The legacy workflows relied heavily on repetitive, multi-hour manual data extraction and verification across disparate IT systems - introducing operational bottlenecks and increasing the risk of human error in regional financial reporting.
-              </p>
-            </div>
-            <div>
-              <div class="modal-section-title">The Diagnostic Approach</div>
-              <p class="modal-section-text" style="margin-bottom: 8px;">
-                To eliminate manual overhead, an end-to-end process re-engineering and automation strategy was executed:
-              </p>
-              <ul class="modal-list">
-                <li><strong>Workflow and Policy Mapping:</strong> Conducted an operational audit mapping system-to-system data paths and human verification steps across cross-border accounting policies.</li>
-                <li><strong>Database and Data Pipeline Integration:</strong> Partnered with IT to analyze data dictionaries, establish secure database access, and build automated data extraction and transformation pipelines.</li>
-                <li><strong>User Acceptance and Validation Testing:</strong> Led Functional Test and User Acceptance Testing (UAT) alongside finance stakeholders to ensure strict compliance, zero-reconciliation errors, and data integrity.</li>
-              </ul>
-            </div>
-            <div>
-              <div class="modal-section-title">The Re-Engineered Solutions</div>
-              <ul class="modal-list">
-                <li><strong>One-Click Automated Reconciliation:</strong> Engineered a customized software application that fully automated the end-to-end daily reconciliation tasks across all APJ countries at the click of a button.</li>
-                <li><strong>Extreme Time Reduction:</strong> Replaced multi-hour manual data matching with an automated process completed in under 10 minutes for the entire Singapore Financial Shared Services Centre.</li>
+                <li><strong>Clinical Role and Mentorship Redesign:</strong> Shifted senior doctors from high-volume routine consultations to active floor supervision and real-time guidance. This eliminated the primary bottleneck of junior doctors having to step away, locate, and wait for senior doctors to review cases.</li>
+                <li><strong>Dynamic Capacity and Shift Optimisation:</strong> Realigned doctor coverage shifts to match the data-verified peak inflow hours, preventing cumulative backlogs from forming in the first place.</li>
               </ul>
             </div>
             <div class="modal-highlight-box">
               <div class="modal-highlight-title">Measurable Verified Impact</div>
               <ul class="modal-list" style="margin-top: 6px;">
-                <li><strong>50% Manpower Savings:</strong> Direct headcount requirement permanently reduced from 4 to 2 while maintaining full regional operational capacity.</li>
-                <li><strong>Cycle Time Acceleration:</strong> Processing times slashed from hours to under 10 minutes per cycle.</li>
+                <li><strong>28-Minute Reduction in Wait Time:</strong> Cut average consultation wait times by 28 minutes across the Children’s Emergency department.</li>
+                <li><strong>Lower Clinician Burnout and Medical Leave:</strong> Achieved a significant drop in doctor medical leave rates, directly validating reduced frontline stress and a healthier work environment.</li>
+                <li><strong>National Quality Recognition:</strong> Awarded the <strong>SingHealth Family Target Zero Harm Award</strong> for improving patient safety and care delivery.</li>
               </ul>
             </div>
           `
         },
-        healthtech: {
+        story2: {
           badge: '20% utilisation increase',
-          title: 'Increased Nurse Capacity Utilisation by 20%',
+          title: 'Increasing Mobile Nursing Capacity Utilisation from 60% to 80% (Speedoc)',
           content: `
             <div>
               <div class="modal-section-title">The Operational Challenge</div>
               <p class="modal-section-text">
-                During a period of rapid business expansion, home-care medical leader Speedoc faced operational challenges due to decentralized scheduling. With mobile nurses dispatched island-wide on an ad-hoc basis, a lack of route optimization and limited workload visibility capped field capacity utilization at just 60% - significantly driving up operational expenditure per visit.
+                During a period of rapid business expansion, mobile nurses were dispatched island-wide for home visits on an ad-hoc basis. Without route optimisation or clear visibility into how shift hours were actually spent, field capacity utilisation was capped at 60%—driving up operating cost per visit while leaving operations managers reactive.
               </p>
             </div>
             <div>
               <div class="modal-section-title">The Diagnostic Approach</div>
               <p class="modal-section-text" style="margin-bottom: 8px;">
-                To establish operational clarity and establish a true performance baseline, a collaborative diagnostic study was conducted:
+                Before building any reporting tools, I worked alongside field operations to fix how capacity was defined and measured:
               </p>
               <ul class="modal-list">
-                <li><strong>Workflow and Capacity Definition:</strong> Partnered closely with field operations to audit dispatch logic, redefine capacity metrics, and establish clear operational boundaries (e.g., standardizing travel time, rest breaks, and active patient consultations).</li>
-                <li><strong>Data Extraction and Transformation:</strong> Built automated data extraction pipelines from core databases to map hourly nurse activities – categorizing time spent across transit, consultations, administrative tasks, and scheduled leave.</li>
+                <li><strong>Workflow and Capacity Definition:</strong> Audited dispatch logic with operations leads to establish clear, standardised operational boundaries across transit time, rest breaks, administrative tasks, leave, and active patient consultations.</li>
+                <li><strong>Automated Data Extraction and Transformation:</strong> Built automated data pipelines (backed by a Star Schema data model) to extract raw operational logs and accurately map nurse activity durations across the full workday.</li>
               </ul>
             </div>
             <div>
-              <div class="modal-section-title">The Re-Engineered Solutions</div>
+              <div class="modal-section-title">The Scalable and Sustainable Solution</div>
               <ul class="modal-list">
-                <li><strong>Automated Operational Dashboards:</strong> Developed real-time reporting dashboards that transformed raw scheduling data into actionable utilization insights for nursing operations managers.</li>
-                <li><strong>Executive Decision Support System:</strong> Integrated daily automated reporting directly into executive management workflows, providing the CEO and senior leaders with daily visibility to support optimisation of workforce planning.</li>
-                <li><strong>Capability Transfer and Training:</strong> Trained nursing leadership on viewing the dashboard from various perspective to ensure sustainable, long-term shift planning.</li>
+                <li><strong>Automated Operational Dashboards:</strong> Developed real-time dashboards that transformed raw activity logs into clear, actionable utilisation insights for nursing operations managers.</li>
+                <li><strong>Executive Decision Support:</strong> Integrated daily automated reporting into senior leadership workflows, giving the CEO and management team daily visibility to guide workforce planning.</li>
+                <li><strong>Capability Transfer and Training:</strong> Coached nursing leaders to interpret utilisation patterns from multiple operational perspectives, embedding sustainable, data-backed shift planning into daily routines.</li>
               </ul>
             </div>
             <div class="modal-highlight-box">
               <div class="modal-highlight-title">Measurable Verified Impact</div>
               <ul class="modal-list" style="margin-top: 6px;">
-                <li><strong>20% Utilization Increase:</strong> Mobile nurse field capacity utilization jumped from 60% to over 80% without increasing staff burnout.</li>
-                <li><strong>Executive Visibility:</strong> Delivered the necessary operational transparency and data foundation required for sustainable regional scaling.</li>
+                <li><strong>20 Percentage-Point Utilisation Gain (60% to 80%+):</strong> Lifted mobile nurse field capacity utilisation from 60% to over 80% through smarter scheduling and reduced idle gaps—without increasing staff burnout.</li>
+                <li><strong>Executive Visibility for Regional Scaling:</strong> Reduced insight turnaround time from 5 days to 1 day and delivered the operational transparency required to scale home-care services sustainably.</li>
+              </ul>
+            </div>
+          `
+        },
+        story3: {
+          badge: '20% fulfilment increase',
+          title: 'Increasing Teleconsultation Fulfilment Rate from 70% to 90% (Speedoc)',
+          content: `
+            <div>
+              <div class="modal-section-title">The Operational Challenge</div>
+              <p class="modal-section-text">
+                As demand for phone consultations grew rapidly, doctor rosters were planned without historical demand data. Consequently, consultation fulfilment was capped at 70%, with nearly one in three appointments cancelled because no doctor was available—frustrating patients, eroding service reliability, and forcing operations teams into constant last-minute firefighting.
+              </p>
+            </div>
+            <div>
+              <div class="modal-section-title">The Diagnostic Approach</div>
+              <p class="modal-section-text" style="margin-bottom: 8px;">
+                To resolve the mismatch between doctor supply and patient demand, I focused on clarifying the ground metrics before building data analytics:
+              </p>
+              <ul class="modal-list">
+                <li><strong>Cancellation Root-Cause and Metric Alignment:</strong> Partnered closely with the Clinical Director to redefine capacity utilisation metrics and standardise cancellation categories—separating true supply shortfalls (cancellations due to no doctor available) from non-capacity events (such as patient emergencies).</li>
+                <li><strong>Automated Demand-Pattern Extraction:</strong> Built automated data extraction pipelines from operational databases to map hourly appointment requests, fulfilled consultations, and valid doctor-unavailable cancellations across days of the week and hours of the day.</li>
+              </ul>
+            </div>
+            <div>
+              <div class="modal-section-title">The Scalable and Sustainable Solution</div>
+              <ul class="modal-list">
+                <li><strong>Demand-Pattern Operational Dashboard:</strong> Developed an automated, real-time analytics dashboard that translated raw booking and cancellation records into clear hourly demand and fulfilment curves for the Clinical Director and operations team.</li>
+                <li><strong>Proactive Roster Planning and Capability Transfer:</strong> Trained the operations team to read hourly demand peaks and troughs and plan doctor availability ahead of time—replacing reactive guesswork with a repeatable, data-driven scheduling workflow.</li>
+              </ul>
+            </div>
+            <div class="modal-highlight-box">
+              <div class="modal-highlight-title">Measurable Verified Impact</div>
+              <ul class="modal-list" style="margin-top: 6px;">
+                <li><strong>20 Percentage-Point Fulfilment Increase (70% to 90%):</strong> Raised phone consultation fulfilment rate from 70% to 90% by aligning doctor coverage with actual hourly patient demand.</li>
+                <li><strong>Fewer Avoidable Cancellations and Less Firefighting:</strong> Significantly reduced doctor-unavailable cancellations, protecting patient care continuity while freeing operations staff from daily scheduling crises.</li>
               </ul>
             </div>
           `
